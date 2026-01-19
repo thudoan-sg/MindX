@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Sliding Puzzle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <button class="btn-start" id="startBtn">Bắt đầu</button>
+    <div id="statusText"></div>
+
+    <div class="main">
+        <div class="board" id="board">
+            <div class="cell" data-value="1">1</div>
+            <div class="cell" data-value="2">2</div>
+            <div class="cell" data-value="3">3</div>
+            <div class="cell" data-value="4">4</div>
+
+            <div class="cell" data-value="5">5</div>
+            <div class="cell" data-value="6">6</div>
+            <div class="cell" data-value="7">7</div>
+            <div class="cell" data-value="8">8</div>
+
+            <div class="cell" data-value="9">9</div>
+            <div class="cell" data-value="10">10</div>
+            <div class="cell" data-value="11">11</div>
+            <div class="cell" data-value="0"></div>
+        </div>
+
+        <div class="side">
+            <div class="timer">
+                <div class="label">Đồng Hồ</div>
+                <div class="time" id="timer">00:00</div>
+            </div>
+
+            <div class="control">
+                <div class="label">Hướng Dẫn Di Chuyển</div>
+                <div class="keys">
+                    <div></div>
+                    <div class="key">↑</div>
+                    <div></div>
+
+                    <div class="key">←</div>
+                    <div class="key">↓</div>
+                    <div class="key">→</div>
+
+                    <div></div>
+                    <div class="key">W</div>
+                    <div></div>
+
+                    <div class="key">A</div>
+                    <div class="key">S</div>
+                    <div class="key">D</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="history">
+        <h3>Lịch Sử Lượt Chơi</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Bước đi</th>
+                    <th>Thời Gian</th>
+                </tr>
+            </thead>
+            <tbody id="historyBody"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
